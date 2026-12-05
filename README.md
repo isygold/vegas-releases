@@ -1,4 +1,4 @@
-> **📖 [Read the Build FAQ first →](https://github.com/isygold/Vegas-Private/blob/1.11.1/VEGAS-DXVK-SAREK-BUILD-FAQ.md)**
+> **📖 [Read the Build FAQ first →](https://github.com/isygold/Vegas/blob/1.11.1/VEGAS-DXVK-SAREK-BUILD-FAQ.md)**
 > Important info about which file to download, VEGAS+VKD3D auto-install, and Unity compatibility.
 
 # vegas-releases
@@ -31,7 +31,7 @@ Each release provides:
 | [v2.7.3-vegas-release-V2](https://github.com/isygold/vegas-releases/releases/tag/v2.7.3-vegas-release-V2) | Jun 12, 2026 | GPU BCn→ASTC Transcoder |
 
 > **Note — can't find a config file for a build?**
-> All VEGAS builds and their artifacts (including `vegas-config-*` `dxvk.conf`) are stationed on the development repo **before** they become releases. If what you need isn't attached to a release at **github.com/isygold/vegas-releases**, go to **github.com/isygold/Vegas-Private** — that's where every build and artifact lives until it's promoted to a release (Actions tab → artifact list).
+> All VEGAS builds and their artifacts (including `vegas-config-*` `dxvk.conf`) are stationed on the source repo **before** they become releases. If what you need isn't attached to a release at **github.com/isygold/vegas-releases**, go to **github.com/isygold/Vegas** — that's where every build and artifact lives until it's promoted to a release (Actions tab → artifact list).
 
 See [CHANGELOG.md](CHANGELOG.md) for full details.
 
